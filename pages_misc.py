@@ -352,4 +352,9 @@ def _partners():
 <ul>
 <li><a class="ext" href="https://kooijdaktechniek.nl/dakdekker-poeldijk/" rel="noopener" target="_blank">dakdekker Poeldijk</a></li>
 </ul>
+
+<h2>Leidingsystemen</h2>
+<ul>
+<li><a class="ext" href="https://www.vandijkleidingsystemen.nl/" rel="noopener" target="_blank">Van Dijk Leidingsystemen</a></li>
+</ul>
 </div>""", priority="0.3"))
