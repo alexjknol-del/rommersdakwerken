@@ -196,6 +196,57 @@ art("btw-negen-procent-isolatie", "2026-05-12",
      "RVO, ISDE isolatiemaatregelen: https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"])
 
 
+art('dakraam-kopen-veelgemaakte-fouten', "2026-12-10",
+    'Een dakraam kopen? Voorkom deze 7 veelgemaakte fouten',
+    'Zeven veelgemaakte fouten bij het kopen van een dakraam, van verkeerde maten en dakhelling tot het gootstuk, zonwering en montagekosten.',
+    'Een nieuw dakraam kan een enorme verbetering zijn voor je woning. Meer natuurlijk daglicht, extra ventilatiemogelijkheden en een prettiger leefomgeving maken het een waardevolle investering.',
+    """<p>Toch komt er bij het kopen van een dakraam meer kijken dan het kiezen van een merk en een afmeting. Een verkeerde keuze kan leiden tot extra montagekosten of jarenlang minder wooncomfort.</p>
+<p>Met deze zeven aandachtspunten voorkom je veelgemaakte fouten.</p>
+<h2>1. Een dakraam kopen op basis van alleen de prijs</h2>
+<p>Het is verleidelijk om direct voor het goedkoopste dakraam te kiezen. Zeker wanneer je bezig bent met een grotere verbouwing en de kosten onder controle wilt houden.</p>
+<p>Toch is de aanschafprijs slechts één onderdeel van de totale investering.</p>
+<p>Kijk ook naar de isolerende eigenschappen, de bediening, het onderhoud en de beschikbaarheid van accessoires. Een goedkoop raam dat niet goed aansluit bij jouw woonwensen, kan uiteindelijk een minder voordelige keuze zijn.</p>
+<h2>2. De verkeerde afmetingen bestellen</h2>
+<p>Bij het vervangen van een bestaand dakraam is het belangrijk om de exacte maatvoering te controleren.</p>
+<p>Veel dakramen beschikken over een typeplaatje waarop de fabrikant, het model en de maatcode staan vermeld. Gebruik deze gegevens bij het selecteren van een vervangend exemplaar.</p>
+<p>Meet je alleen het zichtbare glasoppervlak? Dan bestaat het risico dat je een verkeerde kozijnmaat bestelt.</p>
+<p>Bij een nieuw dakraam moet je bovendien rekening houden met de beschikbare ruimte in de dakconstructie.</p>
+<h2>3. Geen rekening houden met de dakhelling</h2>
+<p>Niet ieder dakraam kan op iedere dakhelling worden geplaatst. De fabrikant geeft doorgaans aan voor welke hellingshoeken een bepaald model geschikt is.</p>
+<p>Ook de combinatie met het juiste gootstuk speelt hierbij een rol.</p>
+<p>Een raam dat niet geschikt is voor de aanwezige dakhelling kan problemen opleveren met de afvoer van regenwater en de aansluiting op de dakbedekking.</p>
+<h2>4. Het verkeerde openingsmechanisme kiezen</h2>
+<p>Een tuimelvenster is geschikt voor veel toepassingen. Toch kan een uitzettuimelvenster prettiger zijn wanneer je vrij uitzicht wilt behouden tijdens het openen.</p>
+<p>Denk ook na over de plaatsing van meubels onder het dakraam. Een bureau, kast of bed kan ervoor zorgen dat bepaalde manieren van bedienen minder praktisch zijn.</p>
+<p>Voor moeilijk bereikbare dakramen zijn elektrische uitvoeringen of modellen op zonne-energie het overwegen waard.</p>
+<h2>5. Het gootstuk vergeten</h2>
+<p>Een gootstuk zorgt voor de aansluiting tussen het dakraam en de omliggende dakbedekking. Het helpt regenwater rondom het raam af te voeren.</p>
+<p>Welk gootstuk je nodig hebt, hangt onder andere af van het type dakraam, de dakbedekking en de gekozen inbouwsituatie.</p>
+<p>Controleer bij het bestellen of het juiste gootstuk inbegrepen is of afzonderlijk moet worden aangeschaft.</p>
+<h2>6. Pas achteraf nadenken over zonwering</h2>
+<p>Een groot dakraam op het zuiden kan voor veel natuurlijk daglicht zorgen. Tijdens warme zomermaanden kan diezelfde lichtinval echter bijdragen aan een hogere binnentemperatuur.</p>
+<p>Denk daarom vooraf na over de mogelijkheden voor buitenzonwering, rolluiken en raamdecoratie.</p>
+<p>In een slaapkamer is verduistering vaak belangrijk. In een werkkamer wil je juist voldoende daglicht behouden en hinderlijke schitteringen beperken.</p>
+<h2>7. De montagekosten onderschatten</h2>
+<p>Naast de aanschaf van het dakraam moet je rekening houden met de montage. Bij het maken van een nieuwe dakopening kunnen aanvullende werkzaamheden aan de constructie nodig zijn.</p>
+<p>Ook isolatie, waterkering, luchtdichting en binnenafwerking verdienen aandacht.</p>
+<p>Vraag daarom vooraf welke werkzaamheden bij de montage zijn inbegrepen. Zo voorkom je onverwachte kosten tijdens de verbouwing.</p>
+<p>Wil je een <a href="https://dakraamplaza.nl/dakraam/">nieuw dakraam kopen</a>? Bij Dakraamplaza kun je verschillende merken, afmetingen en uitvoeringen met elkaar vergelijken.</p>
+<h2>Veelgestelde vragen over het kopen van een dakraam</h2>
+<h3>Welk merk dakraam kan ik het beste kopen?</h3>
+<p>Dat hangt af van jouw budget, dakconstructie en woonwensen. Vergelijk onder andere VELUX, Roto en Ubbink op de eigenschappen die voor jouw situatie belangrijk zijn.</p>
+<h3>Hoe weet ik welke maat dakraam ik nodig heb?</h3>
+<p>Bij vervanging gebruik je bij voorkeur de volledige type- en maatcode van het bestaande raam. Bij een nieuwe dakopening zijn de beschikbare ruimte, dakconstructie en gewenste lichtinval bepalend.</p>
+<h3>Heb ik altijd een vergunning nodig voor een dakraam?</h3>
+<p>Nee, maar er gelden voorwaarden. Controleer voor jouw woning en plaatsingssituatie de vergunningcheck van het Omgevingsloket.</p>
+<h3>Kan ik een dakraam inclusief montage bestellen?</h3>
+<p>Bij Dakraamplaza zijn er mogelijkheden voor professionele montage. Informeer vooraf naar de voorwaarden en werkzaamheden voor jouw specifieke situatie.</p>
+<h2>Koop een dakraam waar je jarenlang plezier van hebt</h2>
+<p>Door vooraf goed na te denken over het type raam, de plaatsing en de benodigde accessoires voorkom je onnodige verrassingen.</p>
+<p>Bij Dakraamplaza helpen we je graag bij het kiezen van een dakraam dat past bij jouw woning, budget en wensen.</p>""",
+    ['Dakraamplaza, dakramen en accessoires: https://dakraamplaza.nl/'])
+
+
 def _fmt(d):
     y, m, dd = d.split("-")
     maanden = ["januari", "februari", "maart", "april", "mei", "juni", "juli",
