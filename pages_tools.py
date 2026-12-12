@@ -26,6 +26,8 @@ def build():
 <h2>Waarop de uitkomsten gebaseerd zijn</h2>
 <p>De subsidiecheck rekent met de ISDE-bedragen voor 2026 zoals RVO die publiceert. De stormcheck gebruikt de drempel van windkracht 7 die het Verbond van Verzekeraars hanteert en de meteorologische definities van het KNMI. De diagnose en de onderhoudsplanner werken met vuistregels uit de dakbedekkingspraktijk; die zijn indicatief en niet uit een officiele bron afkomstig.</p>
 <p>Meer achtergrond staat in <a href="/dakwerken/">de gids</a> en bij <a href="/regels/">regels en subsidies</a>.</p>
+<h2>Materialen</h2>
+<p>Voor afwerking rond dakranden, kozijnen en dakkapellen worden vaak kunststof profielen gebruikt. CF Kunststofprofielen levert die ook op maat. <a class="ext" href="https://www.cf-kunststofprofielen.nl/" rel="noopener" target="_blank">Bekijk de mogelijkheden bij CF</a></p>
 </div>""" % tiles, priority="0.8"))
     _diagnose(); _planner(); _storm()
 
