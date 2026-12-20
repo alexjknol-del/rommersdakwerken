@@ -351,6 +351,7 @@ def _partners():
 <h2>Dakdekkers</h2>
 <ul>
 <li><a class="ext" href="https://kooijdaktechniek.nl/dakdekker-poeldijk/" rel="noopener" target="_blank">dakdekker Poeldijk</a></li>
+<li><a class="ext" href="https://www.dakdekkers-kosten.nl/" rel="noopener" target="_blank">Zoek een dakdekker in de buurt</a></li>
 </ul>
 
 <h2>Leidingsystemen</h2>
